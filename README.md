@@ -63,7 +63,3 @@ Engineering        Distributed systems · Automation · System design
 
 > I believe good engineering is not only about making systems work—it is about making them understandable, repeatable, and resilient.
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=iamKonick&show_icons=true&theme=transparent&hide_border=true" alt="Efthakhar's GitHub statistics" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=iamKonick&layout=compact&theme=transparent&hide_border=true" alt="Efthakhar's most used languages" />
-</p>
