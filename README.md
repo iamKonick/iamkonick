@@ -1,38 +1,69 @@
-### Hello 👋 I am Efty
+# Hi, I'm Efthakhar Ul Alam 👋
 
-## DevOps Geek 
+### DevOps Engineer · Platform Engineering · Cloud Automation · Observability
 
-### Terraform | Docker| Jenkins | Kubernetes | Helm | Sonarqube | Trivy | Grafana | Promtail | Prometheus | 
-- My passion for technology has been a part of me since childhood. I used to dismantle and reassemble gadgets just for the sheer joy of understanding how they worked. My fascination with Entrepreneurship and startups also ignited early on when working on my own Startups [Hello Doggy](https://www.behance.net/gallery/138019249/Hello-Doggy-Dog-Information-Matching-Android-App)
-, [SmartHR](https://www.behance.net/gallery/138018417/SmartHR-Android-Application) & and TripLet. 
+I build reliable systems, automate delivery, and turn complex technical problems into practical, maintainable solutions.
 
-- Fast forward to today, and not much has changed. I'm still the go-to person for technical problem-solving, but now I also create innovative software components and logical solutions to tackle complex challenges.
+I recently completed my **Master of Science in Applied Computer Science** at **Hochschule Schmalkalden – University of Applied Sciences**. My professional journey has taken me from Bangladesh to Germany, where I have grown through hands-on engineering, continuous learning, and the discipline of balancing a demanding full-time role with postgraduate study.
 
-- Let's connect and explore how we can drive innovation together! 💡🚀 
+Currently, I work as a **DevOps Engineer at Hyundai AutoEver Europe GmbH** in Frankfurt, Germany.
 
-#TechnologyEnthusiast #Innovation #AppliedComputerScience #DevOps 
+---
 
+## What I work on
 
-<br>
-<h3>Connect with me</h3>
-<br>
-<a target="_blank" rel="noopener noreferrer" href="https://www.linkedin.com/in/efthakhar-ul-alam-26651a232/"><img align="left" alt="LinkedIn" width="26px" src="https://cdn1.iconfinder.com/data/icons/logotypes/32/square-linkedin-256.png" style="max-width:100%;"></a>
-<a target="_blank" rel="noopener noreferrer" href="https://twitter.com/eftykonick"><img align="left" alt="Twitter" width="26px" src="https://cdn0.iconfinder.com/data/icons/social-flat-rounded-rects/512/twitter-256.png" style="max-width:100%;"></a>
-<a target="_blank" rel="noopener noreferrer" href="https://www.youtube.com/channel/UCwN62O4kxpD0hGl2_CG1yuw"><img align="left" alt="Youtube" width="26px" src="https://cdn3.iconfinder.com/data/icons/2018-social-media-logotypes/1000/2018_social_media_popular_app_logo_youtube-256.png" style="max-width:100%;"></a>
+- Designing and improving CI/CD pipelines
+- Containerization and reproducible environments with Docker
+- Cloud infrastructure, automation, and deployment workflows
+- Linux systems, networking, and troubleshooting
+- Observability, logging, and operational reliability
+- Applying machine learning and retrieval techniques to real-world engineering problems
+- Building tools that make complex systems easier to operate
 
-<br>
-<br>
+## Featured work
 
-## Expertise
+### LogSense
 
-<p><img align="left" alt="Visual Studio Code" width="26px" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/visual-studio-code/visual-studio-code.png" style="max-width:100%;"></p>
+My Master's thesis project: an intelligent log-analysis and incident-support platform.
 
-<p><img align="left" alt="HTML5" width="26px" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/html/html.png" style="max-width:100%;"></p>
+LogSense combines log classification, anomaly detection, severity-based storage routing, vector embeddings, semantic retrieval, retrieval-augmented generation, and an automatic-remedy proof of concept. The system is designed to make large volumes of operational logs more useful for engineers while keeping the environment reproducible through Docker Compose and persistent volumes.
 
-<p><img align="left" alt="CSS3" width="26px" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/css/css.png" style="max-width:100%;"></p>
+### AmbientIQ
 
-<p><img align="left" alt="JavaScript" width="26px" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/javascript/javascript.png" style="max-width:100%;"></p>
+A smart-room ecosystem prototype built around a Pinecone microcontroller and an Android application. The project explored indoor climate monitoring and how connected devices can support healthier and more comfortable living environments.
 
-<p><img align="left" alt="MySQL" width="26px" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/mysql/mysql.png" style="max-width:100%;"></p>
+### Docker–EC2–Jenkins CI/CD Pipeline
 
-<p><img align="left" alt="Git" width="26px" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/git/git.png" style="max-width:100%;"></p>
+A declarative CI/CD pipeline demonstrating automated application delivery with Docker, Amazon EC2, and Jenkins.
+
+## Technology interests
+
+```text
+DevOps             CI/CD · Docker · Jenkins · Linux · Git
+Cloud              AWS · Infrastructure automation · Deployment systems
+Observability      Logging · OpenTelemetry · Incident analysis
+Data & AI          Python · Machine learning · Vector search · RAG
+Databases          PostgreSQL · MongoDB
+Engineering        Distributed systems · Automation · System design
+```
+
+## A little more about me
+
+- 🎓 M.Sc. in Applied Computer Science
+- 🛠️ DevOps Engineer with a strong interest in platform and reliability engineering
+- 🌍 Based in Frankfurt, Germany
+- 🚀 Interested in building products, startups, and practical engineering tools
+- 🌱 Always learning, experimenting, and sharing what I discover
+- 🗣️ Bengali, English, German, and Hindi
+
+## Let's connect
+
+- LinkedIn: [md-efthakhar-ul-alam](https://www.linkedin.com/in/md-efthakhar-ul-alam/)
+- GitHub: [@iamKonick](https://github.com/iamKonick)
+
+> I believe good engineering is not only about making systems work—it is about making them understandable, repeatable, and resilient.
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=iamKonick&show_icons=true&theme=transparent&hide_border=true" alt="Efthakhar's GitHub statistics" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=iamKonick&layout=compact&theme=transparent&hide_border=true" alt="Efthakhar's most used languages" />
+</p>
